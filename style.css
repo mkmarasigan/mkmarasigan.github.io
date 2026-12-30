@@ -1,0 +1,40 @@
+/* Marisse Marasigan: portfolio, version 2.
+   Colors: ivory #F5F1E6, sand #EAE3D2, clay #E4CBBB, plum #44233A, forest #0F2A20, brass #B4842F */
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/InstrumentSans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+body{margin:0;background:#F5F1E6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:#B4842F;text-underline-offset:.2em;transition:opacity .3s cubic-bezier(.22,1,.36,1)}a:hover{opacity:.72}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"WONK" 0;text-wrap:balance}
+h1{font-style:italic;font-variation-settings:"WONK" 1,"opsz" 144}
+p{text-wrap:pretty}
+button,summary{cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #B4842F;outline-offset:4px}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+[hidden]{display:none!important}
+.page{container-type:inline-size;font-family:'Instrument Sans',sans-serif;color:#0F2A20;background:#F5F1E6;font-size:16px;line-height:24px;overflow-x:clip}
+.page *{box-sizing:content-box}
+.page img,.page button,.page select,.page input,.page textarea,.page [style*="border-box"]{box-sizing:border-box}
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:#0F2A20;color:#F5F1E6;padding:12px 24px;font:600 16px/24px 'Instrument Sans',sans-serif}.skip:focus{top:16px}
+.field:focus-visible,.pick:focus-within{outline:3px solid #B4842F;outline-offset:2px}
+.pick:has(input:checked){background:#EAE3D2;border-color:#0F2A20}
+/* long writing */
+.prose>*{margin:0 0 24px}.prose h2{margin:56px 0 16px;font-size:36px;line-height:42px;font-weight:500;letter-spacing:-.02em}.prose h2+h2{margin-top:0}
+.prose h3{margin:40px 0 12px;font-size:24px;line-height:32px;font-weight:500}.prose h3 em{font-style:italic}.prose h2+h3{margin-top:0}.prose>:first-child{margin-top:0}
+.prose>p:first-of-type{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:34px}
+.prose ul,.prose ol,.mail ul,.mail ol,.sheet ul,.sheet ol{padding-left:24px}.prose li,.mail li{margin-bottom:12px;padding-left:4px}.prose li::marker{color:#7A5711}
+.prose a,.mail a{overflow-wrap:anywhere}.prose sup{line-height:0;font-size:12px}
+.prose .credit{margin-top:56px;padding-top:24px;border-top:1px solid #D6CFBC;font:400 16px/24px 'Instrument Sans',sans-serif;color:#4C5C53}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid #D6CFBC;font-size:16px;line-height:24px}th{font-weight:600}
+.mail{display:flex;flex-direction:column;gap:20px;font-size:18px;line-height:28px}.mail>*{margin:0}.mail h2{margin-top:16px;font-size:28px;line-height:34px;font-weight:500;letter-spacing:-.02em}.mail h2:first-child{margin-top:0;font-size:clamp(32px,4cqi,40px);line-height:1.1}.mail h3{margin-top:8px;font-size:22px;line-height:30px;font-weight:500}
+.mail .cta span{display:inline-block;background:#0F2A20;color:#F5F1E6;font-size:16px;line-height:24px;font-weight:600;padding:12px 24px;border-radius:2px}
+.sheet>*{margin:0}.sheet li{margin-bottom:6px}
+@media(max-width:480px){.page nav[aria-label=Main]{gap:12px!important}.page nav[aria-label=Main] a:last-child{padding:12px 13px!important}}
+@media(max-width:720px){.page div:has(>#big){height:min(110vw,520px)!important}}
+.cards a:hover,.thumb:hover{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.sign path{stroke-dasharray:1 1;animation:sign 7s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes sign{0%{stroke-dashoffset:1}40%,74%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@media(prefers-reduced-motion:reduce){.sign path{animation:none;stroke-dasharray:none}}
