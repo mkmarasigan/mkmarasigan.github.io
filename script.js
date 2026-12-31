@@ -97,7 +97,7 @@
     fromLink();
   }
 
-  // Work with me: sends to your inbox through FormSubmit. If that fails, offers a filled in email instead.
+  // Work with me: sends to your inbox through Web3Forms. If that fails, offers a filled in email instead.
   const form = $('#form');
   if (form) {
     const to = 'mkmarasigan.work@gmail.com', button = $('#form-send');
@@ -117,10 +117,10 @@
       $('#form-mailto').href = 'mailto:' + to + '?subject=' + encodeURIComponent('Work with me: ' + name) + '&body=' + encodeURIComponent(message + '\n\nKind of work: ' + work + '\n\n' + name + '\n' + email);
       view('busy');
       try {
-        const res = await fetch('https://formsubmit.co/ajax/' + to, {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ name, email, 'Kind of work': work, message, _subject: 'Work with me: ' + name, _template: 'table' })
+          body: JSON.stringify({ access_key: '00fdce79-a778-408e-a47d-e514d5880a65', subject: 'Work with me: ' + name, from_name: 'Portfolio site', name, email, 'Kind of work': work, message })
         });
         const out = await res.json();
         if (!res.ok || String(out.success) !== 'true') throw new Error('not sent');
