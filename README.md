@@ -13,15 +13,11 @@ Campaigns, ads, emails, search and writing by a digital marketer in Manila.
 
 To set the picture people see when you share the repository, open **Settings > General > Social preview** and upload `images/social-preview.png`.
 
-## Switch on the form
+## The form
 
-The form on `work-with-me.html` sends to mkmarasigan.work@gmail.com through [FormSubmit](https://formsubmit.co), which is free and needs no account. It only sends once the site is online.
+The form on `work-with-me.html` sends to mkmarasigan.work@gmail.com through [Web3Forms](https://web3forms.com). It only sends once the site is online.
 
-1. Open the page on your live site and send yourself a test. The first one may say it didn't go through.
-2. Open the email from FormSubmit and confirm. Check spam if you don't see it.
-3. Send a second test to make sure it lands.
-
-To use another address, change `mkmarasigan.work@gmail.com` in `script.js` and in `work-with-me.html`.
+Messages go to the email address linked to the access key. To use another address, get a key for it from Web3Forms and replace `access_key` in `script.js`. Then change `mkmarasigan.work@gmail.com` in `script.js` and in `work-with-me.html`.
 
 ## Edit it
 
